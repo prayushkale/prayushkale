@@ -1,59 +1,86 @@
-![Prayush Kale — Senior Full Stack Engineer](assets/header.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Prayush Kale — Senior Full Stack Engineer &amp; Independent Builder" src="assets/header-light.svg" width="100%">
+</picture>
 
-## Hi, I'm Prayush 👋
+**Senior Full Stack Engineer** (6+ years shipping production SaaS) · **Independent Builder**  
+Python/FastAPI on the backend, Vue 3/TypeScript on the front, PostgreSQL + AWS underneath — and shipping Rust, Cloudflare Edge, and AI coding-agent tooling on my own since June 2026.
 
-**Senior Full Stack Engineer** — Python/FastAPI on the backend, Vue 3/TypeScript on the front, PostgreSQL + AWS underneath.
-6+ years shipping production SaaS end to end: data model → API → UI → rollout → the 2 a.m. hotfix.
-
-📫 Open to Senior Full Stack / Backend roles (remote or India) — [contact@prayush.dev](mailto:contact@prayush.dev) · [LinkedIn](https://www.linkedin.com/in/prayushkale/) · [prayush.dev](https://prayush.dev) · [what I'm building now](https://prayush.dev/#now)
+Open to Senior Full Stack, Backend, or IoT/Edge roles (remote or India):  
+[prayush.dev](https://prayush.dev) · [what I'm building now](https://prayush.dev/#now) · [LinkedIn](https://www.linkedin.com/in/prayushkale/) · [X](https://x.com/prayushkale) · [Substack](https://prayushkale.substack.com) · [contact@prayush.dev](mailto:contact@prayush.dev)
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/prayushkale)
 
-### What I've built (AIMonks, 2021 – 2026)
+---
 
-- **SpotGenius — real-time smart-parking platform.** #1 contributor to both the Vue 3 and Vue 2 admin dashboards and a core contributor to the FastAPI backend (500+ endpoints) of a 19-service, event-driven platform.
-  - Reporting suite — occupancy, Sankey session flows, compliance and LPR-accuracy reports with drill-downs
-  - Vue 2 → Vue 3 migration of the live parking-map module with switchable Google Maps / Konva canvas renderers
-  - ANPR vehicle matching, multi-plate permits with bulk CSV grants, background-job reliability fixes
-  - Created the Smart Sign edge server that drives parking-availability boards on NVIDIA Jetson kiosks
-- **NeuralMarker — AI data-annotation SaaS.** Video annotation workspace on Paper.js, a command-pattern undo/redo engine, AI-assisted labeling (DEXTR, SuperPixel) and Razorpay subscription billing.
+### Production Track Record (AIMonks, 2021 – 2026)
 
-10k+ commits across these codebases.
+- **SpotGenius** *(real-time smart-parking SaaS — 19-service event-driven platform in team context)*: #1 contributor to the Vue 3 (~137k-line TS SPA) & Vue 2 admin dashboards and core contributor to the central FastAPI backend (500+ endpoints).
+  - Rebuilt **DigiMap** live lot monitoring in Vue 3 with runtime-switchable Google Maps / Konva canvas renderers and multi-level views.
+  - Designed the **5-report analytics suite** end-to-end (Occupancy, Sankey Session Flows, Violations, Permits, LPR Accuracy) with drill-downs and scheduled email exports.
+  - Shipped **ANPR entry↔exit matching** & crop IoU alignment fixes, **unified multi-plate CSV permits** (5k-row guardrails + migrations), and **Huey job-backlog / idempotency** fixes.
+  - Created and owned the **Smart Sign edge server** (FastAPI + Docker on NVIDIA Jetson kiosks) with ETag/304 caching and flicker-free DOM updates.
+- **NeuralMarker** *(multi-tenant AI data-annotation SaaS)*: Built the **Paper.js video annotation engine** (Flask/MongoDB), command-pattern undo/redo + ~30 shortcuts, DEXTR/SuperPixel AI-assisted selection, Razorpay billing, and Celery/Socket.IO/S3 presigned upload pipelines.
 
-### Stack
+---
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white)
+### Open Source
 
-### Open source
+| Project | What it does | Stack | Link |
+|---|---|---|---|
+| [**Chillax**](https://github.com/prayushkale/chillax-app) | Event-sourced terminal & web manager for a team of AI coding agents (PM, dev, QA, release) over ACP & MCP. Prebuilt binaries + Homebrew tap. | Rust (`ratatui`, `axum`, `sqlx`), ACP, MCP | [Site](https://chillax.prayush.dev) |
+| [**Agentic Workflow Kit**](https://github.com/prayushkale/agentic-workflow) | Staged, hook-enforced SDLC for Claude Code (`research → spec → parallel worktrees → review → confirmed release`) with merge locks & CI self-tests. | Bash, Python, Claude Code hooks | [Repo](https://github.com/prayushkale/agentic-workflow) |
+| [**LoadCraft 3D**](https://github.com/prayushkale/loadcraft-3d) | Free, MIT 3D container, truck & tyre load planner with live 3D tire/axle load vectors, tyre lacing & printable warehouse PDFs. | TypeScript, React, Three.js, Cloudflare | [Live App](https://load.prayush.dev) |
+| [**agentic-setup**](https://github.com/prayushkale/agentic-setup) | Guided, fully reversible CLI installer for coding-agent setups (Claude Code, Codex, Gemini CLI, Command Code). | TypeScript, Node CLI | [npm](https://www.npmjs.com/package/agentic-setup) |
+| [**be-creative**](https://github.com/prayushkale/be-creative) | Open-source creativity-science thinking engine skill (`Originality × Effectiveness × Surprise`) for coding agents. | Markdown (`SKILL.md`) | [Repo](https://github.com/prayushkale/be-creative) |
+| [**skills**](https://github.com/prayushkale/skills) | Daily agent skills with rubric evals & tests (`tiered-subagents`, `safe-disk-cleanup`, `fast-browser`, `impossible-site`). | Markdown, JS/TS, evals | [Repo](https://github.com/prayushkale/skills) |
+| [**Zerodha Quick Trade**](https://github.com/prayushkale/zerodha-quick-option-buy-sell) | Fast single-user NIFTY options trading UI on Kite Connect v3 with dual CE/PE charts, auto SL/exit & inverse triggers. | React 18, Express, WebSockets | [Repo](https://github.com/prayushkale/zerodha-quick-option-buy-sell) |
+| [**NiftyCasino**](https://github.com/prayushkale/nifty-casino) | Play-money NIFTY closing-auction forecasting game with live SSE streaming & a 200k-run Monte Carlo CI gate. | SvelteKit, Supabase, SSE | [Repo](https://github.com/prayushkale/nifty-casino) |
 
-- [**chillax**](https://github.com/prayushkale/chillax-app) — you are the stakeholder, a team of AI coding agents runs the company: PM, devs, tech lead and QA with sprint and release gates (Rust, ratatui, axum, Agent Client Protocol, MCP) · [site](https://chillax.prayush.dev)
-- [**agentic-setup**](https://github.com/prayushkale/agentic-setup) — guided, reversible installer for a coding-agent setup (Claude Code, Codex, Gemini CLI, Command Code) · `npx agentic-setup`
-- [**easy-recommendations**](https://github.com/prayushkale/easy-recommendations) — get LinkedIn recommendations without the awkwardness, self-hosted on Cloudflare
-- [**skills**](https://github.com/prayushkale/skills) — agent skills I use daily (batch tasks, tiered subagents, X and LinkedIn writing)
-- [**The Discipline of Markets**](https://niftychronicles.com/book/) — a free book on trading discipline
+---
 
-### Products
+### Shipped Products & Active Builds
 
-- **Specatro** — a market-prediction game built on real historical events (Godot). Launching November 2026, follow [@prayushkale](https://x.com/prayushkale) for the link
-- [**Nifty Chronicles**](https://niftychronicles.com) — pre-market Nifty analysis every trading day, plus weekly reviews
-- [**YouTube Book Maker**](https://youtubebookmaker.com) — turns a YouTube channel into a book
-- [**Localooru**](https://localooru.com) — a hyper-local app, in progress
+- [**Specatro**](https://play.google.com/store/apps/details?id=com.specatro.game) *(Live on Google Play · Nov 2026)* — Roguelike market-history game built in Godot 4 with synthetic charts from 328 researched events · [specatro.prayush.dev](https://specatro.prayush.dev)
+- [**Nifty Chronicles**](https://niftychronicles.com) *(Publishing daily)* — Static Indian-market analysis site: daily pre-market reports, data studies, automated Remotion/Three.js video shorts, and the free book [*The Discipline of Markets*](https://niftychronicles.com/book/)
+- [**YouTube Book Maker**](https://youtubebookmaker.com) *(Live)* — AWS CDK + Step Functions + Fargate pipeline turning a YouTube channel into a typeset Typst PDF/EPUB book
+- [**SIH AI-Buildable Explorer**](https://sih-explorer.prayush.dev) *(Live)* — 2,758 Smart India Hackathon problems (2017–2026) scored for AI buildability, backed by a remote MCP server & hybrid semantic/BM25 search
+- **In progress:** [**Localooru**](https://localooru.com) *(Rust/axum + cell-based Postgres + Tauri 2 hyper-local marketplace)* · **OI Analyzer v2** *(Cloudflare Workers/DO/D1/R2 + SvelteKit 5)* · **Deskimp** *(native macOS Swift coding-agent watcher)* · **Babu Knows Best** *(Typst book, 131 sources audited)*
 
-### Fun
+---
 
-- [**Aparichit**](https://aparichit.prayush.dev) — an AI short film and its site
-- [**Web Evolution**](https://web-evolution.prayush.dev) — scroll through the history of web design
-- [**Shakuni**](https://shakuni.prayush.dev) — a 3D dice game from the Mahabharata
+### Technical Stack
 
-### More
+| Layer | Technologies |
+|---|---|
+| **Production Core (6+ yrs)** | `Python` · `FastAPI` · `Flask` · `SQLAlchemy` · `TypeScript` · `Vue 3 / 2` · `PostgreSQL (PostGIS)` · `Redis` · `MongoDB` · `AWS (ECS, Step Functions, CDK, Lambda, S3, SQS)` · `Docker` · `NVIDIA Jetson` · `OpenTelemetry` |
+| **Systems, Edge & AI Tooling** | `Rust (axum, tokio, ratatui, sqlx)` · `Cloudflare (Workers, Durable Objects, D1, R2)` · `MCP` · `ACP` · `Claude Code hooks/evals` · `SvelteKit` · `Astro` · `React` · `Three.js / WebGL` · `Godot 4` · `Tauri 2` |
 
-[free-alternatives](https://github.com/prayushkale/free-alternatives) · [nifty-casino](https://github.com/prayushkale/nifty-casino) · [magic-pencil-app](https://github.com/prayushkale/magic-pencil-app) · [ink-paper-visualizer](https://github.com/prayushkale/ink-paper-visualizer) · [tools-for-market-analysis](https://github.com/prayushkale/tools-for-market-analysis)
+---
+
+### Recently Active Public Repos
+
+<!-- RECENT_REPOS:START -->
+- [**be-creative**](https://github.com/prayushkale/be-creative) *(Docs · Dec 2026)* — Open-source creativity-science thinking engine skill (Originality × Effectiveness × Surprise) for AI coding agents.
+- [**loadcraft-3d**](https://github.com/prayushkale/loadcraft-3d) *(TypeScript · Dec 2026)* — 100% free, MIT open-source 3D container, truck & tyre load planner — realistic 3D trucks, live 3D tire & axle load vectors… · [live](https://load.prayush.dev)
+- [**skills**](https://github.com/prayushkale/skills) *(Shell · Dec 2026)* — My personal agent skills
+- [**agentic-workflow**](https://github.com/prayushkale/agentic-workflow) *(Shell · Dec 2026)* — A staged, hook-enforced SDLC kit for Claude Code: research → spec → design → parallel stories → review → confirmed release. One-line…
+- [**chillax-app**](https://github.com/prayushkale/chillax-app) *(Rust · Nov 2026)* — A terminal-first manager for an AI product team. You are the stakeholder: Chillax hires coding agents over ACP, plans sprints and… · [live](https://chillax.prayush.dev)
+<!-- RECENT_REPOS:END -->
+
+<details>
+<summary><strong>More live builds, 3D experiments &amp; writing</strong></summary>
+
+- [**Web Evolution**](https://web-evolution.prayush.dev) — One site rebuilt across 12 web eras (1990–2026) with animated transitions & view-source drawer
+- [**Dangle**](https://opengame.io/g/asuhsfsr73) — 3D shadow-theatre browser game built for OpenGame Game Jam #1
+- [**Aparichit**](https://aparichit.prayush.dev) — Three.js + GLSL tribute site with Claude Haiku classification & 5 languages
+- [**Shakuni**](https://shakuni.prayush.dev) — 3D Mahabharata dice game with painted-folio art direction & voiced cast
+- [**Ink & Film**](https://github.com/prayushkale/ink-paper-visualizer) — Three.js ink-blots streamed into continuous AI video via fal.ai WebRTC realtime
+- [**BAGH**](https://bagh.prayush.dev) — 5-chapter WebGL night story of a Bengal tiger on a bioluminescent Sundarbans tideflat
+- [**Warren Buffett — The Long Hill**](https://buffett.prayush.dev) — Berkshire tribute ledger with 62-ribbon WebGL compounding strata
+- [**DHVANI**](https://tts.prayush.dev) — Commercial-safe Indic TTS benchmark and acoustic listening hall
+- [**People of Nagpur**](https://peopleofnagpur.com) — Walkable 3D Nagpur centered on Jhansi Rani Square
+- [**Full dated shipping timeline → prayush.dev/#now**](https://prayush.dev/#now)
+
+</details>

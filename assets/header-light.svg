@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="236" viewBox="0 0 1280 236" role="img" aria-label="Prayush Kale — Senior Full Stack Engineer and Independent Builder">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#f6f8fa"/>
+      <stop offset="100%" stop-color="#eff6f5"/>
+    </linearGradient>
+    <radialGradient id="glow-light" cx="82%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#00695d" stop-opacity="0.10"/>
+      <stop offset="55%" stop-color="#0969da" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave-primary-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00695d" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#00695d" stop-opacity="0.65"/>
+      <stop offset="76%" stop-color="#0969da" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#00695d" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="wave-secondary-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#0969da" stop-opacity="0.28"/>
+      <stop offset="80%" stop-color="#00695d" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00695d" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="wave-fill-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00695d" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#00695d" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#8c959f" fill-opacity="0.38"/>
+    </pattern>
+    <linearGradient id="grid-mask-grad-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="52%" stop-color="#000000"/>
+      <stop offset="78%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <mask id="grid-mask-light">
+      <rect width="1280" height="236" fill="url(#grid-mask-grad-light)"/>
+    </mask>
+    <clipPath id="card-clip-light">
+      <rect x="0.5" y="0.5" width="1279" height="235" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-light)">
+    <!-- Background -->
+    <rect width="1280" height="236" fill="url(#bg-light)"/>
+    <rect width="1280" height="236" fill="url(#glow-light)"/>
+
+    <!-- Subtle telemetry dot matrix on right side -->
+    <rect width="1280" height="236" fill="url(#grid-light)" mask="url(#grid-mask-light)"/>
+
+    <!-- Layered signal & topographic curves -->
+    <path d="M 760 236 C 835 196, 868 118, 955 126 C 1045 135, 1095 62, 1192 74 C 1232 79, 1258 60, 1280 48 L 1280 236 Z" fill="url(#wave-fill-light)"/>
+    <path d="M 730 226 C 818 192, 855 102, 955 116 C 1048 129, 1098 48, 1196 66 C 1236 73, 1262 56, 1280 44" fill="none" stroke="url(#wave-primary-light)" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 775 232 C 860 198, 902 138, 992 148 C 1078 158, 1134 96, 1220 106 C 1249 109, 1267 98, 1280 90" fill="none" stroke="url(#wave-secondary-light)" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 820 236 C 895 210, 948 166, 1034 174 C 1114 182, 1170 134, 1242 140 C 1259 141, 1271 136, 1280 130" fill="none" stroke="#00695d" stroke-opacity="0.22" stroke-width="1.1" stroke-dasharray="4 6"/>
+
+    <!-- Signal nodes (exact points on primary spline) -->
+    <circle cx="955" cy="116" r="4" fill="#ffffff" stroke="#00695d" stroke-width="2"/>
+    <circle cx="1073.6" cy="89.1" r="3.5" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+    <circle cx="1196" cy="66" r="4.5" fill="#00695d" fill-opacity="0.18"/>
+    <circle cx="1196" cy="66" r="2.6" fill="#00695d"/>
+
+    <!-- Left accent rule -->
+    <rect x="0" y="0" width="4" height="236" fill="#00695d" fill-opacity="0.88"/>
+
+    <!-- Kicker line -->
+    <circle cx="62" cy="54" r="4" fill="#00695d"/>
+    <text x="76" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" letter-spacing="1.4" fill="#57606a">
+      <tspan fill="#00695d">OPEN TO SENIOR ROLES</tspan>
+      <tspan dx="10" fill="#afb8c1">/</tspan>
+      <tspan dx="10">NAGPUR, INDIA (REMOTE)</tspan>
+      <tspan dx="10" fill="#afb8c1">/</tspan>
+      <tspan dx="10">PRAYUSH.DEV</tspan>
+    </text>
+
+    <!-- Primary Title -->
+    <text x="58" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.8" fill="#1f2328">Prayush Kale</text>
+
+    <!-- Subtitle -->
+    <text x="58" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="500" fill="#24292f">Senior Full Stack Engineer  ·  Independent Builder</text>
+
+    <!-- Stack telemetry line -->
+    <text x="58" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#57606a">Python / FastAPI  ·  Vue / TypeScript  ·  PostgreSQL &amp; AWS  ·  Rust  ·  Cloudflare Edge  ·  AI Agents</text>
+  </g>
+
+  <!-- Crisp border -->
+  <rect x="0.5" y="0.5" width="1279" height="235" rx="14" fill="none" stroke="#d0d7de" stroke-width="1"/>
+</svg>
