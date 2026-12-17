@@ -62,11 +62,11 @@ Open to Senior Full Stack, Backend, or IoT/Edge roles (remote or India):
 ### Recently Active Public Repos
 
 <!-- RECENT_REPOS:START -->
+- [**deskimp**](https://github.com/prayushkale/deskimp) *(Swift · Dec 2026)* — An animated imp that watches Claude Code and Codex and lets you approve them from a speech bubble, plus developer utilities and a… · [live](https://prayushkale.github.io/deskimp/)
 - [**skills**](https://github.com/prayushkale/skills) *(Shell · Dec 2026)* — My personal agent skills
 - [**be-creative**](https://github.com/prayushkale/be-creative) *(Docs · Dec 2026)* — Open-source creativity-science thinking engine skill (Originality × Effectiveness × Surprise) for AI coding agents.
 - [**loadcraft-3d**](https://github.com/prayushkale/loadcraft-3d) *(TypeScript · Dec 2026)* — 100% free, MIT open-source 3D container, truck & tyre load planner — realistic 3D trucks, live 3D tire & axle load vectors… · [live](https://load.prayush.dev)
 - [**agentic-workflow**](https://github.com/prayushkale/agentic-workflow) *(Shell · Dec 2026)* — A staged, hook-enforced SDLC kit for Claude Code: research → spec → design → parallel stories → review → confirmed release. One-line…
-- [**chillax-app**](https://github.com/prayushkale/chillax-app) *(Rust · Nov 2026)* — A terminal-first manager for an AI product team. You are the stakeholder: Chillax hires coding agents over ACP, plans sprints and… · [live](https://chillax.prayush.dev)
 <!-- RECENT_REPOS:END -->
 
 <details>
