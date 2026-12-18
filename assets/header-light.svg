@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="236" viewBox="0 0 1280 236" role="img" aria-label="Prayush Kale — Senior Full Stack Engineer and Independent Builder">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="236" viewBox="0 0 1280 236" role="img" aria-label="Prayush Kale — Full Stack Engineer">
   <defs>
     <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#ffffff"/>
@@ -69,9 +69,9 @@
     <!-- Kicker line -->
     <circle cx="62" cy="54" r="4" fill="#00695d"/>
     <text x="76" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" letter-spacing="1.4" fill="#57606a">
-      <tspan fill="#00695d">OPEN TO SENIOR ROLES</tspan>
+      <tspan fill="#00695d">OPEN TO FULL-STACK ROLES</tspan>
       <tspan dx="10" fill="#afb8c1">/</tspan>
-      <tspan dx="10">NAGPUR, INDIA (REMOTE)</tspan>
+      <tspan dx="10">NAGPUR, INDIA · OPEN TO RELOCATION</tspan>
       <tspan dx="10" fill="#afb8c1">/</tspan>
       <tspan dx="10">PRAYUSH.DEV</tspan>
     </text>
@@ -80,10 +80,10 @@
     <text x="58" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.8" fill="#1f2328">Prayush Kale</text>
 
     <!-- Subtitle -->
-    <text x="58" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="500" fill="#24292f">Senior Full Stack Engineer  ·  Independent Builder</text>
+    <text x="58" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="500" fill="#24292f">Full Stack Engineer</text>
 
     <!-- Stack telemetry line -->
-    <text x="58" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#57606a">Python / FastAPI  ·  Vue / TypeScript  ·  PostgreSQL &amp; AWS  ·  Rust  ·  Cloudflare Edge  ·  AI Agents</text>
+    <text x="58" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#57606a">Python / FastAPI  ·  Vue 3 / TypeScript  ·  PostgreSQL  ·  AWS</text>
   </g>
 
   <!-- Crisp border -->
