@@ -20,13 +20,13 @@ Smart-parking SaaS: an event-driven platform turning parking-lot camera events i
 - Shipped a unified multi-plate permit model end to end, and rebuilt DigiMap lot monitoring with switchable Google Maps and Konva renderers.
 - Fixed a production Huey backlog with statement timeouts, task expiry and locking, and idempotent deletes.
 
-**Full Stack Engineer · AIMonks (NeuralMarker)** · Jun 2021 – Feb 2022 · Remote
+**Full Stack Engineer · AIMonks (NeuralMarker)** · Jan 2021 – Feb 2022 · Remote
 - Built the Video Annotation Engine end to end, with a Vue 2 / PaperJS canvas player, plus the undo/redo and keyboard-shortcut framework.
 
-**Co-founder & Engineer · bootstrapped fintech startup** · Mar 2020 – Feb 2021
+**Co-founder & Engineer · bootstrapped fintech startup** · Feb 2020 – Nov 2020
 - Built a market-analysis web app: NSE data into NIFTY heat-maps, index-weight views and a sentiment indicator ([tools-for-market-analysis](https://github.com/prayushkale/tools-for-market-analysis)).
 
-**Associate Systems Engineer · Tata Consultancy Services** · Jun 2018 – Dec 2019
+**Assistant Systems Engineer · Tata Consultancy Services** · Jun 2018 – Dec 2019
 
 **Full Stack Engineer · Self-employed** · Jun 2026 – present
 - Shipped my own products: NiftyChronicles.com, YouTubeBookMaker.com and the Specatro game on Google Play.
