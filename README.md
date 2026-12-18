@@ -4,7 +4,7 @@
   <img alt="Prayush Kale — Full Stack Engineer" src="assets/header-light.svg" width="100%">
 </picture>
 
-**Full Stack Engineer** with 6+ years shipping production SaaS end to end: Python/FastAPI backends, Vue 3 + TypeScript frontends, PostgreSQL and AWS underneath. Based in Nagpur, India, open to full-stack roles and to relocation.
+**Full Stack Engineer** with 6+ years shipping production SaaS and event-driven distributed systems end to end. Built a ~137k-line TypeScript front-end SPA from commit one and served as #2 contributor to a 500+ endpoint Python/FastAPI and PostgreSQL backend on AWS, strong in system design, REST APIs, React/Vue, testing and monitoring. Based in Nagpur, India (open to relocation).
 
 [prayush.dev](https://prayush.dev) · [Résumé (PDF)](https://prayush.dev/resume/Prayush_Kale_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/prayushkale/) · [contact@prayush.dev](mailto:contact@prayush.dev)
 
@@ -12,34 +12,40 @@
 
 ### Experience
 
+**Full Stack Engineer · Self-employed** · Jun 2026 – Present · Nagpur, India
+- Architected [YouTubeBookMaker.com](https://youtubebookmaker.com) on AWS CDK (5 stacks): Step Functions, 15 Python Lambdas, Fargate/ECS, DynamoDB, S3, SQS, CloudWatch alarms (148 tests); also shipped [NiftyChronicles.com](https://niftychronicles.com) and [Specatro](https://play.google.com/store/apps/details?id=com.specatro.game).
+- Direct AI agents against self-written specs, system design docs and automated testing gates to ship full stack apps.
+
 **Full Stack Engineer · AIMonks (SpotGenius)** · Mar 2022 – Jun 2026 · Remote
-Smart-parking SaaS: an event-driven platform turning parking-lot camera events into occupancy, License Plate Recognition (LPR), permit and enforcement workflows.
-- Built the Vue 3 admin (~137k-line TypeScript SPA) from its first commit and drove the incremental Vue 2 → Vue 3 migration; top contributor to both admins.
-- Designed and built the 5-report Parking Reporting Suite (Vue 3, FastAPI, PostgreSQL) with drill-downs, CSV exports and scheduled emails.
-- #2 of 10+ contributors to the central FastAPI service (500+ endpoints), authoring 260+ of its Alembic migrations.
-- Shipped a unified multi-plate permit model end to end, and rebuilt DigiMap lot monitoring with switchable Google Maps and Konva renderers.
-- Fixed a production Huey backlog with statement timeouts, task expiry and locking, and idempotent deletes.
+Smart-parking SaaS: 19-service event-driven microservices platform (FastAPI, Kafka, PostgreSQL, Redis, AWS ECS).
+- Built the Vue 3 front-end admin (~137k-line TypeScript SPA, HTML5/CSS3) from commit one and drove the Vue 2 to Vue 3 migration; top contributor to both admins (45% of commits each) and author of front-end conventions.
+- Designed and built the 5-report Parking Reporting Suite (Vue 3, FastAPI, PostgreSQL): Occupancy, Sessions (Sankey), Violations, Permit Usage and LPR Accuracy, with drill-downs, CSV exports and scheduled emails.
+- Owned alerts, LPR, permits, reporting and device-management REST APIs in the central Python/FastAPI service (500+ endpoints, 100+ SQLAlchemy models); #2 of 10+ contributors, authoring 260+ Alembic migrations.
+- Rebuilt DigiMap real-time lot monitoring in Vue 3 with switchable Google Maps and Konva renderers, multi-level views, timeline, search, Vite chunking and Mixpanel retry-based analytics.
+- Diagnosed a production Huey queue backlog where hung PostgreSQL queries starved workers; led root-cause analysis and fixed it with statement timeouts, task expiry/locking, idempotent deletes with alerts and dedup.
+- Shipped a unified multi-plate permit model (CSV bulk upload, duplicate-merge, concurrent-vehicle limits, 5,000-row / 6 MB guardrails), the alert workflow UI and an end-to-end LPR/alert Testing Tool.
+- Delivered ~650 Agile tickets across backend and front-end repos; required for code reviews across all three, served on migration-failure escalation, shipped CI/CD hotfixes for operational excellence and led mentoring.
 
 **Full Stack Engineer · AIMonks (NeuralMarker)** · Jan 2021 – Feb 2022 · Remote
-- Built the Video Annotation Engine end to end, with a Vue 2 / PaperJS canvas player, plus the undo/redo and keyboard-shortcut framework.
+Multi-tenant AI data-annotation SaaS: image/video labeling, AI pre-labeling, quality review and billing.
+- Built the Video Annotation Engine end to end: frame-indexed Flask/MongoDB REST APIs, Vue 2 / PaperJS canvas player with per-frame timeline, copy-across-frames, command undo/redo and keyboard shortcuts.
+- Moved report generation to Celery async workers, added Socket.IO live updates and shipped direct-to-S3 uploads via AWS Lambda presigned URLs.
 
-**Co-founder & Engineer · bootstrapped fintech startup** · Feb 2020 – Nov 2020
-- Built a market-analysis web app: NSE data into NIFTY heat-maps, index-weight views and a sentiment indicator ([tools-for-market-analysis](https://github.com/prayushkale/tools-for-market-analysis)).
+**Co-founder & Engineer · Bootstrapped fintech startup** · Feb 2020 – Nov 2020 · Nagpur, India
+- Built a market-analysis web app (React, Redux, Material UI, JavaScript, HTML5, CSS3) scraping NSE data into sortable NIFTY stock heat-maps, index-weight views and a market-sentiment indicator used by early testers ([tools-for-market-analysis](https://github.com/prayushkale/tools-for-market-analysis)).
 
-**Assistant Systems Engineer · Tata Consultancy Services** · Jun 2018 – Dec 2019
-
-**Full Stack Engineer · Self-employed** · Jun 2026 – present
-- Shipped my own products: NiftyChronicles.com, YouTubeBookMaker.com and the Specatro game on Google Play.
+**Assistant Systems Engineer · Tata Consultancy Services** · Jun 2018 – Dec 2019 · Hyderabad, India
+- Triaged production incidents for a major U.S. banking client, driving root-cause analysis and operational excellence.
 
 ### Skills
 
 | | |
 |---|---|
-| **Languages** | Python · TypeScript · JavaScript · SQL |
-| **Frontend & Visualization** | Vue 3 · React · Vuetify · Vite · Konva · PaperJS · ChartJS · Google Maps API |
-| **Backend & Data** | FastAPI · Alembic · Huey · PostgreSQL (PostGIS) · Redis · REST · SSE |
-| **Cloud & DevOps** | AWS (ECS, S3, SES, IAM) · Docker · GitHub Actions · New Relic |
-| **Testing & Quality** | pytest · Vitest · Playwright · CI gates |
+| **Languages** | TypeScript · JavaScript (ES6+) · Python · SQL · HTML5 · CSS3 |
+| **Front-End & UI** | React · Vue 3 · Redux · Pinia · Vuetify · Vite · Konva · PaperJS · Highcharts · ChartJS · Google Maps |
+| **Backend & Data** | FastAPI · Flask · Node.js · SQLAlchemy · Alembic · Celery · Huey · REST APIs · WebSockets · SSE · Microservices · PostgreSQL (PostGIS) · DynamoDB · Redis · MongoDB · Kafka |
+| **Cloud** | AWS (ECS, Fargate, Lambda, Step Functions, CDK, S3, SQS, CloudWatch) · Docker · CI/CD · New Relic |
+| **Testing & AI** | pytest · Vitest · Playwright · CI gates · AI Agents (Claude Code, Claude API) · System Design · Agile SDLC |
 
 ---
 
